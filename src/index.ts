@@ -1,5 +1,5 @@
 import { type Plugin, type ResolvedConfig, normalizePath } from "vite";
-// Build: 2027-01-01 01:30:20 | run 1798785020
+// Build: 2027-01-01 19:04:36 | run 1798848276
 import { resolve, relative } from "path";
 import { writeFileSync, existsSync, mkdirSync } from "fs";
 
